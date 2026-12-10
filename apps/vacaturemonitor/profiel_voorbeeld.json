@@ -1,0 +1,32 @@
+{
+ "_uitleg": "VOORBEELD van een zoekprofiel (een fictieve senior data-analist). Normaal maakt de app dit bestand zelf uit je cv. Wil je het zelf invullen: kopieer het naar <gegevensmap>/profiel.json en pas het aan. Woorden zijn hoofdletterongevoelig en matchen op het begin van een woord.",
+ "naam": "Sam",
+ "profiel": "Sam heeft een master econometrie en ruim 8 jaar ervaring als data-analist en BI-specialist, de laatste 4 jaar als senior BI-consultant bij een energiebedrijf. Sterk in SQL, Power BI, datamodellering en het vertalen van vragen uit de organisatie naar dashboards. Zoekt een senior of lead-rol in data & analytics of business intelligence bij een middelgrote tot grote organisatie, liefst met een maatschappelijk karakter. Leidinggevende rollen over een klein team zijn ook interessant. Niet interessant: junior functies, pure softwareontwikkeling, sales en functies zonder analyse-inhoud.",
+ "zoektermen": ["data analist", "data analyst", "senior data analist", "BI specialist", "business intelligence", "power bi", "BI consultant", "data engineer", "analytics engineer", "lead data", "data & analytics", "datamodellering", "rapportage specialist", "informatie analist", "business analist data"],
+ "titels_kern": ["data analist", "data analyst", "bi specialist", "business intelligence", "bi consultant", "analytics engineer", "power bi"],
+ "titels_verwant": ["data engineer", "data scientist", "informatieanalist", "informatie analist", "business analist", "business analyst", "rapportage", "reporting", "data lead", "lead data", "teamlead data", "data & analytics", "data en analytics"],
+ "titels_breed": ["adviseur", "consultant", "specialist", "analist", "analyst", "expert", "lead", "manager"],
+ "kernbegrippen": ["power bi", "dax", "sql", "datamodel", "data warehouse", "datawarehouse", "etl", "dashboard", "kpi", "stuurinformatie", "rapportage", "fabric", "azure", "databricks", "python", "data governance", "datakwaliteit", "self-service"],
+ "zwaarte_woorden": ["senior", "lead", "principal", "hoofd", "head of", "manager", "teamleider", "expert"],
+ "organisaties": {
+  "Alliander": ["alliander", "liander"],
+  "Rijksoverheid": ["ministerie", "rijksoverheid"],
+  "Gemeente": ["gemeente "]
+ },
+ "organisaties_uit": [],
+ "uit_junior": ["junior", "trainee", "stagiair", "stage", "internship", "intern", "afstudeer", "werkstudent", "starter", "graduate"],
+ "uit_titel": ["sales", "accountmanager", "software developer", "front-end", "frontend", "back-end", "helpdesk", "servicedesk"],
+ "uit_tekst_regels": [
+  {"reden": "puur softwareontwikkeling", "woorden": ["java", "c#", ".net", "react", "kotlin"], "min_treffers": 3, "tenzij": ["power bi", "dashboard", "rapportage"]}
+ ],
+ "sporen": [
+  {"id": "hoofd", "label": "Data & BI"},
+  {"id": "leiding", "label": "Leidinggevend", "woorden": ["lead", "teamleider", "manager", "hoofd", "head of"]}
+ ],
+ "min_salaris_max": 5000,
+ "salaris_bonus_vanaf": 6000,
+ "min_uren": 32,
+ "max_reistijd_min": 90,
+ "drempel_dashboard": 30,
+ "drempel_top": 75
+}

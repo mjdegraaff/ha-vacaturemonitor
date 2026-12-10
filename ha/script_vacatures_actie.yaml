@@ -1,0 +1,33 @@
+# Instellingen > Automatiseringen en scènes > Scripts > + Script toevoegen >
+# ⋮ (rechtsboven) > Bewerken in YAML > alles vervangen door dit > Opslaan.
+# Het script-id moet vacatures_actie zijn (script.vacatures_actie).
+alias: Vacatures – actie
+description: Doorgeefluik van het Vacatures-dashboard naar de AppDaemon-app (zodat ook niet-admins knoppen kunnen gebruiken).
+icon: mdi:briefcase-search-outline
+mode: queued
+max: 20
+fields:
+  actie:
+    name: Actie
+    description: feedback, nu, cv, herbeoordeel, test
+    required: true
+    selector:
+      text: {}
+  data:
+    name: Gegevens
+    description: JSON-tekst met de gegevens voor de actie
+    required: false
+    selector:
+      text:
+        multiline: true
+  user_id:
+    name: Gebruiker
+    required: false
+    selector:
+      text: {}
+sequence:
+  - event: vacatures_actie
+    event_data:
+      actie: "{{ actie }}"
+      data: "{{ data | default('{}') }}"
+      user_id: "{{ user_id | default('') }}"

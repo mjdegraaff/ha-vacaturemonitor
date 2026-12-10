@@ -1,0 +1,10 @@
+# Nieuw dashboard: Instellingen > Dashboards > + Dashboard toevoegen > "Nieuw dashboard vanaf nul",
+# titel "Vacatures", URL vacature-monitor. Open het, ⋮ > Bewerken > ⋮ > Raw-configuratie-editor,
+# en vervang alles door:
+views:
+  - title: Vacatures
+    path: vacatures
+    type: panel
+    cards:
+      - type: custom:vacature-card
+        entity: sensor.vacatures
